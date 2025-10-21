@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOA — Goal Oriented Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <a href="#" class="logo">G<span style="color: #00821e;">O</span>A</a>
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#mentors">Mentors</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn-primary">Enroll Now</a>
+      <div class="menu-toggle"><i class='bx bx-menu'></i></div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <h1>Learn to <span style="color: black;">Code</span> <br> Build <span style="color: black;">Your</span> Future</h1>
+        <p>Goal Oriented Academy offers professional <br> programming courses to help you master coding, <br> develop real projects, and kickstart your tech career.</p>
+        <a href="#courses" class="btn-primary1">Explore Courses</a>
+      </div>
+      <div class="hero-image">
+        <img src="goa.jpg" alt="Coding Academy" class="imgGOA">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About GOA</h2>
+      <p>GOA (Goal Oriented Academy) is a leading programming academy where we teach coding with a hands-on approach. Our mission is to help students gain practical skills, develop innovative projects, and prepare for a successful career in technology.</p>
+    </div>
+  </section>
+
+  <section id="courses" class="courses">
+    <div class="container">
+      <h2>Our Courses</h2>
+      <div class="course-grid">
+        <div class="course-card">
+          <img src="frontend.jpg">
+          <h3>Frontend Development</h3>
+          <p>Learn HTML, CSS, JavaScript, and modern frameworks to build beautiful, interactive websites.</p>
+        </div>
+        <div class="course-card">
+          <img src="Backend-Development.webp">
+          <h3>Backend Development</h3>
+          <p>Master Node.js, databases, and server-side programming to build robust applications.</p>
+        </div>
+        <div class="course-card">
+          <img src="fullstack.png">
+          <h3>Fullstack Development</h3>
+          <p>Combine frontend and backend skills to create complete, deployable web applications.</p>
+        </div>
+        <div class="course-card">
+          <img src="game.png">
+          <h3>Game Development</h3>
+          <p>Learn Unity, C#, and game mechanics to design and develop your own games.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="mentors" class="mentors">
+    <div class="container">
+      <h2>Meet Our Mentors</h2>
+      <div class="mentor-grid">
+        <div class="mentor-card">
+          <img src="mentor1.jpg" alt="Mentor Davit Janezashvili">
+          <h3>Davit Janezashvili</h3>
+          <p>Frontend Expert with years of experience in building interactive web apps.</p>
+        </div>
+        <div class="mentor-card">
+          <img src="mentor2.jpg" alt="Mentor Zurab Kuchava">
+          <h3>Zurab Kuchava</h3>
+          <p>World-renowned mathematician, computer science expert.</p>
+        </div>
+        <div class="mentor-card">
+          <img src="mentor3.jpg" alt="Mentor Nika Keshelava">
+          <h3>Nika Keshelava</h3>
+          <p>Founder of our academy and a specialist in various fields of programming.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2>What Our Students Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <p>"GOA helped me build my first fullstack project and land my first internship!"</p>
+          <h4>- Giorgi K.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"The mentors are amazing, hands-on, and truly care about your progress."</p>
+          <h4>- Gabriel N.</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"I learned so much in just a few months — highly recommend GOA."</p>
+          <h4>- David G.</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <div class="contact-grid">
+        <div>
+          <p><strong>Email:</strong> info@goaacademy.com</p>
+          <p><strong>Phone:</strong> +123 456 7890</p>
+          <p><strong>Address:</strong> 123 Tech Street, City, Country</p>
+          <p><strong>Social:</strong> <a href="https://www.facebook.com/nika11keshelava" target="_blank">Facebook</a> | <a href="https://www.instagram.com/goal_oriented_academy__goa/" target="_blank">Instagram</a></p>
+        </div>
+        <form action="#" method="POST">
+          <input type="text" placeholder="Name" required>
+          <input type="email" placeholder="Email" required>
+          <textarea placeholder="Message" rows="5" required></textarea>
+          <button type="submit" class="btn-primary2" style="border-bottom: 2px solid #00821e;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Goal Oriented Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
